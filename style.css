@@ -1,0 +1,59 @@
+:root {
+  --bg-dark:      #1a1a2e;
+  --bg-mid:       #16213e;
+  --bg-deep:      #0f3460;
+  --accent:       #e2b04a;
+  --text-primary: #f0f0f0;
+  --text-muted:   #ffffff33;
+  --card-bg:      #ffffff0d;
+  --card-border:  #ffffff1a;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-dark);
+}
+
+.site-name {
+  color: var(--accent);
+  text-align: center;
+}
+
+.box {
+  margin: 0 auto;
+  max-width: 300px;
+  width: 90%;
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  text-align: center;
+  padding: 10px;
+}
+
+.logo {
+  color: var(--accent);
+  font-weight: 300;
+  font-size:12px ;
+}
+
+.h2-advice {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.hr-split {
+  border: none;
+  height: 1px;
+  background-color: var(--card-border);
+  width: 80%;
+}
+
+.bt-advice {
+  background-color: var(--accent);
+  border: none;
+  border-radius: 12px;
+  color: var(--bg-dark);
+  padding: 0.3em 1em;
+  font-size: 14px;
+}
